@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    background: #f6f6f6;
+}
+
+#sort-filter {
+    margin-bottom: 0.5rem;
+}
+
+.list-item {
+    margin: 0.5em 0;
+    width: 100%;
+    text-align: left;
+    background: #f6f6f6;
+    border: 1px solid #e0e0e0;
+    padding: 0.6rem 0.8rem;
+    box-sizing: border-box;
+}
+
+#main {
+    display: flex;
+}
+
+#list {
+    flex: 0 0 45%;
+}
+
+#details {
+    margin: 0.5em 1em;
+    flex: 1;
+}
+
+.details-box {
+    padding: 1rem;
+    background: #f6f6f6;
+    border: 1px solid #e0e0e0;
+    box-sizing: border-box;
+}
+
+#error {
+    color:red;
+}

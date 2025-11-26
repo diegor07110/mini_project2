@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>Diego's Course Explorer</title>
+        <link href="styles.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <h1>Course Explorer</h1>
+
+        <section id="load-courses">
+            <h2>Load Courses (JSON)</h2>
+            <input type="file" id="input" accept=".json">
+            <div id="error"></div>
+        </section>
+        
+        <section id="sort-filter">
+            <h2>Sort and Filter</h2>
+
+            <label>
+                Department:
+                <select id="department-filter">
+                    <option value="All">All</option>
+                </select>
+            </label>
+
+            <label>
+                Level:
+                <select id="level-filter">
+                    <option value="All">All</option>
+                </select>
+            </label>
+
+            <label>
+                Credits:
+                <select id="credits-filter">
+                    <option value="All">All</option>
+                </select>
+            </label>
+
+            <label>
+                Instructor:
+                <select id="instructor-filter">
+                    <option value="All">All</option>
+                </select>
+            </label>
+
+            <label>
+                Sort By:
+                <select id="sort">
+                    <option value="none">None</option>
+                    <option value="id(a-z)">ID (A-Z)</option>
+                    <option value="id(z-a)">ID (Z-A)</option>
+                    <option value="title(a-z)">Title (A-Z)</option>
+                    <option value="title(z-a)">Title (Z-A)</option>
+                    <option value="semester(earliest first)">Semester (Earliest first)</option>
+                    <option value="semester(latest first)">Semester (Latest first)</option>
+                </select>
+            </label>
+        </section>
+
+        <main id="main">
+            <section id="list">
+            </section>
+
+            <section id="details">
+            </section>
+        </main>
+        
+
+        <script src="logic.js"></script>
+    </body>
+</html>
